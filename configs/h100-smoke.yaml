@@ -1,0 +1,12 @@
+backend: cuda
+variant: reference_full
+normalization: global_active_token
+steps: 2
+batch_size: 4
+rollouts_per_prompt: 2
+microbatch_size: 1
+seed: 42
+warmup: 0
+max_response_length: 192
+save_every: 1
+export_every: 1

@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=69"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "sdpo-math"
+version = "0.1.0"
+description = "Mathematical reasoning experiments with a pinned SDPO actor"
+requires-python = ">=3.11,<3.13"
+
+[tool.setuptools.packages.find]
+include = ["sdpo_math*", "data_tools*", "evaluation*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
+[tool.setuptools.package-data]
+data_tools = ["*.json", "requirements.txt"]
+evaluation = ["requirements-*.txt"]

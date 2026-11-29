@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "status": "PASS",
+  "verification_device": "CPU",
+  "verification_type": "release export integrity only",
+  "stored_summary_count_checks": 103,
+  "accuracy_row_count": 106,
+  "paired_rows_checked": 77,
+  "contract_count": 9,
+  "checks": [
+    "Every accuracy equals stored correct/total.",
+    "Every exported pair totals its denominator and matches both stored accuracies.",
+    "Available original summaries match exported correct/total.",
+    "All evaluation IDs and referenced matched baselines exist.",
+    "No model inference, optimization, grading, or benchmark rescore was executed."
+  ],
+  "historical_results_hardware": "Ascend 910C",
+  "h100_runtime_verified": false
+}

@@ -1,0 +1,309 @@
+{
+  "schema_version": 1,
+  "contracts": {
+    "contract_d54932cf444da3cd": {
+      "backend": "vllm",
+      "dtype": "bfloat16",
+      "sampling": false,
+      "temperature": 0.0,
+      "top_p": 1.0,
+      "top_k": -1,
+      "repetition_penalty": 1.0,
+      "n": 1,
+      "seed": 42,
+      "max_new_tokens": 16384,
+      "stop_token_ids": [
+        151645,
+        151643
+      ],
+      "tensor_parallel_size": 1,
+      "batch_size": 8,
+      "num_shards": 16,
+      "teacher_feedback": false,
+      "test_time_updates": false,
+      "system_prompt_digest": "8559162d10010189cec8cb8adc38358b361db0ad44c4ab34fbfaee002f64eb39",
+      "user_template_digest": "c274399494f7ccc389a758e89aa37c11adaf3ca5bb14e4d4edabfcabb8b7c4c7",
+      "user_prompt_sha256_by_id_digest": "06ceb31d7bb0c30fffa5aa9e73c140d158706973a5b4d4a94495c5c08dd993f8",
+      "engine": {
+        "max_model_len": 32768,
+        "max_num_seqs": 8,
+        "max_num_batched_tokens": 8192,
+        "gpu_memory_utilization": 0.5,
+        "enforce_eager": true,
+        "enable_prefix_caching": false,
+        "generation_config": "vllm"
+      },
+      "grader_contract": {
+        "kind": "mathverify",
+        "packages": {
+          "math-verify": "0.9.0",
+          "latex2sympy2-extended": "1.11.0",
+          "antlr4-python3-runtime": "4.13.2",
+          "sympy": "1.14.0"
+        },
+        "compatibility_sha256": "f11f00a127c6515d50bab0c1c809f5c112163c7116d367fc39d3d904813f4d56"
+      },
+      "grader_sha256": "0e224f19776ad71a111bc38bc8c54fdc956e9f38df513a0ef171d22b83744191"
+    },
+    "contract_171bc8f471048409": {
+      "backend": "vllm",
+      "dtype": "bfloat16",
+      "sampling": false,
+      "temperature": 0.0,
+      "top_p": 1.0,
+      "top_k": -1,
+      "repetition_penalty": 1.0,
+      "n": 1,
+      "seed": 42,
+      "max_new_tokens": 16384,
+      "stop_token_ids": [
+        151645,
+        151643
+      ],
+      "tensor_parallel_size": 1,
+      "batch_size": 8,
+      "num_shards": 16,
+      "teacher_feedback": false,
+      "test_time_updates": false,
+      "system_prompt_digest": "8559162d10010189cec8cb8adc38358b361db0ad44c4ab34fbfaee002f64eb39",
+      "user_template_digest": "c274399494f7ccc389a758e89aa37c11adaf3ca5bb14e4d4edabfcabb8b7c4c7",
+      "user_prompt_sha256_by_id_digest": "4856c8ec99e374443ecb0b2e959d04dfaf4baa65609cb037658bfeca3da377b9",
+      "engine": {
+        "max_model_len": 32768,
+        "max_num_seqs": 8,
+        "max_num_batched_tokens": 8192,
+        "gpu_memory_utilization": 0.5,
+        "enforce_eager": true,
+        "enable_prefix_caching": false,
+        "generation_config": "vllm"
+      },
+      "grader_contract": {
+        "kind": "mathverify",
+        "packages": {
+          "math-verify": "0.9.0",
+          "latex2sympy2-extended": "1.11.0",
+          "antlr4-python3-runtime": "4.13.2",
+          "sympy": "1.14.0"
+        },
+        "compatibility_sha256": "f11f00a127c6515d50bab0c1c809f5c112163c7116d367fc39d3d904813f4d56"
+      },
+      "grader_sha256": "0e224f19776ad71a111bc38bc8c54fdc956e9f38df513a0ef171d22b83744191"
+    },
+    "contract_7b627d0eef8f6b4b": {
+      "backend": "vllm",
+      "dtype": "bfloat16",
+      "sampling": false,
+      "temperature": 0.0,
+      "top_p": 1.0,
+      "top_k": -1,
+      "repetition_penalty": 1.0,
+      "n": 1,
+      "seed": 42,
+      "max_new_tokens": 16384,
+      "stop_token_ids": [
+        151645,
+        151643
+      ],
+      "tensor_parallel_size": 1,
+      "batch_size": 8,
+      "num_shards": 16,
+      "teacher_feedback": false,
+      "test_time_updates": false,
+      "system_prompt_digest": "8559162d10010189cec8cb8adc38358b361db0ad44c4ab34fbfaee002f64eb39",
+      "user_template_digest": "c274399494f7ccc389a758e89aa37c11adaf3ca5bb14e4d4edabfcabb8b7c4c7",
+      "user_prompt_sha256_by_id_digest": "1025e2b9e284d2e89e1c92b05e606491415f66a043d7709b0d908af34f1190fa",
+      "engine": {
+        "max_model_len": 32768,
+        "max_num_seqs": 8,
+        "max_num_batched_tokens": 8192,
+        "gpu_memory_utilization": 0.5,
+        "enforce_eager": true,
+        "enable_prefix_caching": false,
+        "generation_config": "vllm"
+      },
+      "grader_contract": {
+        "kind": "olympiad_official"
+      },
+      "grader_sha256": "0e224f19776ad71a111bc38bc8c54fdc956e9f38df513a0ef171d22b83744191"
+    },
+    "contract_cfc441dbe8d80d3f": {
+      "backend": "vllm",
+      "dtype": "bfloat16",
+      "sampling": false,
+      "temperature": 0.0,
+      "top_p": 1.0,
+      "top_k": -1,
+      "repetition_penalty": 1.0,
+      "n": 1,
+      "seed": 42,
+      "max_new_tokens": 4096,
+      "stop_token_ids": [
+        151645,
+        151643
+      ],
+      "batch_size": 8,
+      "num_shards": 16,
+      "teacher_feedback": false,
+      "test_time_updates": false,
+      "system_prompt_digest": "8559162d10010189cec8cb8adc38358b361db0ad44c4ab34fbfaee002f64eb39",
+      "user_template_digest": "c274399494f7ccc389a758e89aa37c11adaf3ca5bb14e4d4edabfcabb8b7c4c7",
+      "grader_sha256": "57437298da4c3c92c5bc2ae2060f2bcad08bee90376d890bdadd29c1c13fdc8d"
+    },
+    "contract_d3e556b206177c3f": {
+      "backend": "vllm",
+      "dtype": "bfloat16",
+      "sampling": false,
+      "temperature": 0.0,
+      "top_p": 1.0,
+      "top_k": -1,
+      "repetition_penalty": 1.0,
+      "n": 1,
+      "seed": 42,
+      "max_new_tokens": 4096,
+      "stop_token_ids": [
+        151645,
+        151643
+      ],
+      "batch_size": 8,
+      "num_shards": 16,
+      "teacher_feedback": false,
+      "test_time_updates": false,
+      "system_prompt_digest": "8559162d10010189cec8cb8adc38358b361db0ad44c4ab34fbfaee002f64eb39",
+      "user_template_digest": "c274399494f7ccc389a758e89aa37c11adaf3ca5bb14e4d4edabfcabb8b7c4c7",
+      "grader_sha256": "0eff64de9ef0a9eaf038ffb5395d7607ff1038de63195d4b2e1a94f03738cbab"
+    },
+    "contract_4af3b39918b0bd62": {
+      "backend": "vllm",
+      "dtype": "bfloat16",
+      "sampling": false,
+      "temperature": 0.0,
+      "top_p": 1.0,
+      "top_k": -1,
+      "repetition_penalty": 1.0,
+      "n": 1,
+      "seed": 42,
+      "max_new_tokens": 16384,
+      "stop_token_ids": [
+        151645,
+        151643
+      ],
+      "tensor_parallel_size": 1,
+      "batch_size": 8,
+      "num_shards": 16,
+      "teacher_feedback": false,
+      "test_time_updates": false,
+      "system_prompt_digest": "8559162d10010189cec8cb8adc38358b361db0ad44c4ab34fbfaee002f64eb39",
+      "user_template_digest": "c274399494f7ccc389a758e89aa37c11adaf3ca5bb14e4d4edabfcabb8b7c4c7",
+      "user_prompt_sha256_by_id_digest": "19eabaaf483abf65540382262015fd8a94cdfc8a5f018e29a4bf170333f443c9",
+      "engine": {
+        "max_model_len": 32768,
+        "max_num_seqs": 8,
+        "max_num_batched_tokens": 8192,
+        "gpu_memory_utilization": 0.5,
+        "enforce_eager": true,
+        "enable_prefix_caching": false,
+        "generation_config": "vllm"
+      },
+      "grader_contract": {
+        "kind": "mathverify",
+        "packages": {
+          "math-verify": "0.9.0",
+          "latex2sympy2-extended": "1.11.0",
+          "antlr4-python3-runtime": "4.13.2",
+          "sympy": "1.14.0"
+        },
+        "compatibility_sha256": "f11f00a127c6515d50bab0c1c809f5c112163c7116d367fc39d3d904813f4d56"
+      },
+      "grader_sha256": "0e224f19776ad71a111bc38bc8c54fdc956e9f38df513a0ef171d22b83744191"
+    },
+    "contract_4fafd5411dd94706": {
+      "backend": "vllm",
+      "dtype": "bfloat16",
+      "sampling": false,
+      "temperature": 0.0,
+      "top_p": 1.0,
+      "top_k": -1,
+      "repetition_penalty": 1.0,
+      "n": 1,
+      "seed": 42,
+      "max_new_tokens": 16384,
+      "stop_token_ids": [
+        151645,
+        151643
+      ],
+      "tensor_parallel_size": 1,
+      "batch_size": 8,
+      "num_shards": 8,
+      "teacher_feedback": false,
+      "test_time_updates": false,
+      "system_prompt_digest": "8559162d10010189cec8cb8adc38358b361db0ad44c4ab34fbfaee002f64eb39",
+      "user_template_digest": "c274399494f7ccc389a758e89aa37c11adaf3ca5bb14e4d4edabfcabb8b7c4c7",
+      "user_prompt_sha256_by_id_digest": "a599024190e7e4f27e0537f89322fb16b6fba8009609f813a996276d4d1f782b",
+      "engine": {
+        "max_model_len": 32768,
+        "max_num_seqs": 8,
+        "max_num_batched_tokens": 8192,
+        "gpu_memory_utilization": 0.5,
+        "enforce_eager": true,
+        "enable_prefix_caching": false,
+        "generation_config": "vllm"
+      },
+      "grader_contract": {
+        "kind": "mathverify",
+        "packages": {
+          "math-verify": "0.9.0",
+          "latex2sympy2-extended": "1.11.0",
+          "antlr4-python3-runtime": "4.13.2",
+          "sympy": "1.14.0"
+        },
+        "compatibility_sha256": "f11f00a127c6515d50bab0c1c809f5c112163c7116d367fc39d3d904813f4d56"
+      },
+      "grader_sha256": "0e224f19776ad71a111bc38bc8c54fdc956e9f38df513a0ef171d22b83744191"
+    },
+    "contract_6be788eec0706ecd": {
+      "backend": "vllm",
+      "dtype": "bfloat16",
+      "sampling": false,
+      "temperature": 0.0,
+      "top_p": 1.0,
+      "top_k": -1,
+      "repetition_penalty": 1.0,
+      "n": 1,
+      "seed": 42,
+      "max_new_tokens": 16384,
+      "stop_token_ids": [
+        151645,
+        151643
+      ],
+      "tensor_parallel_size": 1,
+      "batch_size": 8,
+      "num_shards": 16,
+      "teacher_feedback": false,
+      "test_time_updates": false,
+      "system_prompt_digest": "8559162d10010189cec8cb8adc38358b361db0ad44c4ab34fbfaee002f64eb39",
+      "user_template_digest": "c274399494f7ccc389a758e89aa37c11adaf3ca5bb14e4d4edabfcabb8b7c4c7",
+      "user_prompt_sha256_by_id_digest": "a599024190e7e4f27e0537f89322fb16b6fba8009609f813a996276d4d1f782b",
+      "engine": {
+        "max_model_len": 32768,
+        "max_num_seqs": 8,
+        "max_num_batched_tokens": 8192,
+        "gpu_memory_utilization": 0.5,
+        "enforce_eager": true,
+        "enable_prefix_caching": false,
+        "generation_config": "vllm"
+      },
+      "grader_contract": {
+        "kind": "mathverify",
+        "packages": {
+          "math-verify": "0.9.0",
+          "latex2sympy2-extended": "1.11.0",
+          "antlr4-python3-runtime": "4.13.2",
+          "sympy": "1.14.0"
+        },
+        "compatibility_sha256": "f11f00a127c6515d50bab0c1c809f5c112163c7116d367fc39d3d904813f4d56"
+      },
+      "grader_sha256": "0e224f19776ad71a111bc38bc8c54fdc956e9f38df513a0ef171d22b83744191"
+    },
+    "contract_44136fa355b3678a": {}
+  }
+}

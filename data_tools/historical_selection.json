@@ -1,0 +1,182 @@
+{
+  "excluded_unparsed_training_labels": [
+    "math-train:algebra:1556",
+    "math-train:algebra:1652",
+    "math-train:counting_and_probability:163",
+    "math-train:geometry:358",
+    "math-train:intermediate_algebra:579",
+    "math-train:number_theory:737",
+    "math-train:number_theory:775",
+    "math-train:prealgebra:928",
+    "math-train:precalculus:185",
+    "math-train:precalculus:189",
+    "math-train:precalculus:32",
+    "math-train:precalculus:547"
+  ],
+  "excluded_overlong_training_prompts": [],
+  "eligible_training_questions": 6907,
+  "difficulty_coverage": {
+    "qwen15b": {
+      "4": {
+        "groups": 64,
+        "correct": 131,
+        "all_wrong": 20,
+        "all_correct": 17,
+        "mixed": 27,
+        "failed_trajectories": 125,
+        "failures_with_same_question_success": 45,
+        "failures_with_complete_boxed_success": 45,
+        "truncated": 0
+      },
+      "8": {
+        "groups": 64,
+        "correct": 258,
+        "all_wrong": 18,
+        "all_correct": 11,
+        "mixed": 35,
+        "failed_trajectories": 254,
+        "failures_with_same_question_success": 110,
+        "failures_with_complete_boxed_success": 110,
+        "truncated": 0
+      },
+      "by_level_at_8": {
+        "1": {
+          "groups": 3,
+          "correct": 18,
+          "all_wrong": 0,
+          "all_correct": 1,
+          "mixed": 2,
+          "failed_trajectories": 6,
+          "failures_with_same_question_success": 6,
+          "failures_with_complete_boxed_success": 6,
+          "truncated": 0
+        },
+        "2": {
+          "groups": 11,
+          "correct": 64,
+          "all_wrong": 0,
+          "all_correct": 2,
+          "mixed": 9,
+          "failed_trajectories": 24,
+          "failures_with_same_question_success": 24,
+          "failures_with_complete_boxed_success": 24,
+          "truncated": 0
+        },
+        "3": {
+          "groups": 14,
+          "correct": 80,
+          "all_wrong": 1,
+          "all_correct": 4,
+          "mixed": 9,
+          "failed_trajectories": 32,
+          "failures_with_same_question_success": 24,
+          "failures_with_complete_boxed_success": 24,
+          "truncated": 0
+        },
+        "4": {
+          "groups": 13,
+          "correct": 60,
+          "all_wrong": 3,
+          "all_correct": 4,
+          "mixed": 6,
+          "failed_trajectories": 44,
+          "failures_with_same_question_success": 20,
+          "failures_with_complete_boxed_success": 20,
+          "truncated": 0
+        },
+        "5": {
+          "groups": 23,
+          "correct": 36,
+          "all_wrong": 14,
+          "all_correct": 0,
+          "mixed": 9,
+          "failed_trajectories": 148,
+          "failures_with_same_question_success": 36,
+          "failures_with_complete_boxed_success": 36,
+          "truncated": 0
+        }
+      }
+    },
+    "qwen7b": {
+      "4": {
+        "groups": 64,
+        "correct": 195,
+        "all_wrong": 7,
+        "all_correct": 36,
+        "mixed": 21,
+        "failed_trajectories": 61,
+        "failures_with_same_question_success": 33,
+        "failures_with_complete_boxed_success": 33,
+        "truncated": 0
+      },
+      "8": {
+        "groups": 64,
+        "correct": 395,
+        "all_wrong": 6,
+        "all_correct": 35,
+        "mixed": 23,
+        "failed_trajectories": 117,
+        "failures_with_same_question_success": 69,
+        "failures_with_complete_boxed_success": 69,
+        "truncated": 0
+      },
+      "by_level_at_8": {
+        "1": {
+          "groups": 3,
+          "correct": 24,
+          "all_wrong": 0,
+          "all_correct": 3,
+          "mixed": 0,
+          "failed_trajectories": 0,
+          "failures_with_same_question_success": 0,
+          "failures_with_complete_boxed_success": 0,
+          "truncated": 0
+        },
+        "2": {
+          "groups": 11,
+          "correct": 84,
+          "all_wrong": 0,
+          "all_correct": 9,
+          "mixed": 2,
+          "failed_trajectories": 4,
+          "failures_with_same_question_success": 4,
+          "failures_with_complete_boxed_success": 4,
+          "truncated": 0
+        },
+        "3": {
+          "groups": 14,
+          "correct": 108,
+          "all_wrong": 0,
+          "all_correct": 13,
+          "mixed": 1,
+          "failed_trajectories": 4,
+          "failures_with_same_question_success": 4,
+          "failures_with_complete_boxed_success": 4,
+          "truncated": 0
+        },
+        "4": {
+          "groups": 13,
+          "correct": 82,
+          "all_wrong": 0,
+          "all_correct": 6,
+          "mixed": 7,
+          "failed_trajectories": 22,
+          "failures_with_same_question_success": 22,
+          "failures_with_complete_boxed_success": 22,
+          "truncated": 0
+        },
+        "5": {
+          "groups": 23,
+          "correct": 97,
+          "all_wrong": 6,
+          "all_correct": 4,
+          "mixed": 13,
+          "failed_trajectories": 87,
+          "failures_with_same_question_success": 39,
+          "failures_with_complete_boxed_success": 39,
+          "truncated": 0
+        }
+      }
+    }
+  }
+}

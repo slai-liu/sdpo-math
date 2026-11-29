@@ -1,0 +1,16 @@
+SDPO Math research baseline
+
+The external lasgroup/SDPO source is pinned at
+7c457fc1b1f636ae794eb0362ba37d4743b06fbc. The upstream source distribution is
+licensed under Apache License 2.0. See upstream/LICENSE. File-specific notices
+remain in the external checkout. The upstream/token-details.patch identifies
+the local addition to its core loss and changes the opt-in observation path.
+
+The associated verl implementation credits Bytedance Ltd. and/or its affiliates
+and the other contributors named in the original files. Attribution and the
+provenance of the project adapters are documented in docs/SOURCE_MAP.md.
+
+This repository does not assign a new license to the course project additions.
+Distribution of code, external software, data, and models follows their
+respective owners' permissions and licenses. No third-party dataset or model
+weights are included.

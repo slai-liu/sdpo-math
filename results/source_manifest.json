@@ -1,0 +1,72 @@
+{
+  "schema_version": 1,
+  "source_artifacts": [
+    {
+      "source_collection": "course_evidence_v2",
+      "artifact_name": "experiment_registry.csv",
+      "sha256": "3cd9ac506a16a84ecf8fdd03b25c1707ebfa73d9c4b57f15c08c06afa2c55f49"
+    },
+    {
+      "source_collection": "course_evidence_v2_patch_v1",
+      "artifact_name": "evaluation_registry.csv",
+      "sha256": "178ae4f2c94bd58a7bcda913154d618389af991df9f578920ad8dcfb4eb5051e"
+    },
+    {
+      "source_collection": "course_evidence_v2",
+      "artifact_name": "benchmark_results.csv",
+      "sha256": "bcec5134e70092bee79ae63e619c2f4c2215487533d09fb7ee2c49833e62f3ee"
+    },
+    {
+      "source_collection": "course_evidence_v2_patch_v1",
+      "artifact_name": "development_results.csv",
+      "sha256": "76cd4bcfee3837dcf2189effbb2418e958a58d8dee7f952117aad806b57a5e7b"
+    },
+    {
+      "source_collection": "normalization_ablation_v1",
+      "artifact_name": "benchmark_results.csv",
+      "sha256": "5a76caa27fd6b58972218b74e35ef619d9b3390c8fa1620bdc82603e03bf7038"
+    },
+    {
+      "source_collection": "normalization_ablation_v1",
+      "artifact_name": "development_results.csv",
+      "sha256": "ca5e19222268148bf58391125e1cc11e7329f4741ac2bba9d61d3a5ec22d7e5d"
+    },
+    {
+      "source_collection": "course_evidence_v2",
+      "artifact_name": "benchmark_paired_counts.csv",
+      "sha256": "1b6ac0b22e1033976ea6672cb5e5251078f97d28ce4bf34c75576b7ad5d448ce"
+    },
+    {
+      "source_collection": "course_evidence_v2_patch_v1",
+      "artifact_name": "development_paired_counts.csv",
+      "sha256": "3320bace45eb2896f409ac3178be34d8b5d302e82036cd1fab67ae20ec435696"
+    },
+    {
+      "source_collection": "normalization_ablation_v1",
+      "artifact_name": "benchmark_paired_counts.csv",
+      "sha256": "f25b71d992b8e19f9a07afeba580ede9d85530b899d804fbc4b3aab25c02dcca"
+    },
+    {
+      "source_collection": "normalization_ablation_v1",
+      "artifact_name": "baseline_replay_paired_counts.csv",
+      "sha256": "9f53ce1913c94c4e31fa48e83e8df2764b4b37f6418ac4864db6648b7f1ad3b9"
+    },
+    {
+      "source_collection": "study_v1_feedback",
+      "artifact_name": "summary.json",
+      "sha256": "2b457e5fe0749a19950ca29baf91a7ab142d851ec07083f4c98ce90c23401828"
+    },
+    {
+      "source_collection": "reference_v1_feedback",
+      "artifact_name": "summary.json",
+      "sha256": "26883c733c6d305f0f9017e519c070d984fb8545fb6a78bef6f8283527585910"
+    },
+    {
+      "source_collection": "study_v3_teacher_context",
+      "artifact_name": "summary.json",
+      "sha256": "612ed820109c5bd08caafb241b74bc4fbf44f53386c7530504dcd53d090df81e"
+    }
+  ],
+  "source_policy": "Artifact names and source experiment IDs identify private historical evidence; all internal locations and raw text are excluded.",
+  "export_policy": "Whitelist-only aggregate metadata. No data rows, questions, references, completions, prompts, weights, logs, or credentials are redistributed."
+}

@@ -1,0 +1,36 @@
+--- a/verl/trainer/ppo/core_algos.py
++++ b/verl/trainer/ppo/core_algos.py
+@@ -1095,6 +1095,7 @@
+     self_distillation_mask: Optional[torch.Tensor] = None,
+     loss_agg_mode: str = "token-mean",
+     rollout_is_weights: Optional[torch.Tensor] = None,
++    return_token_details: bool = False,
+ ) -> tuple[torch.Tensor, dict[str, Any]]:
+ 
+     metrics = {}
+@@ -1185,6 +1186,25 @@
+         loss_agg_mode=loss_agg_mode,
+         batch_num_tokens=loss_mask.sum().clamp(min=1.0),
+     )
++    # sdpo-math extension: opt-in details from the exact native computation.
++    # The default return path continues to expose an empty metrics dictionary.
++    if return_token_details:
++        if self_distillation_config.full_logit_distillation:
++            granularity = (
++                "full_vocabulary" if not use_topk else
++                "student_topk_and_tail_bucket" if self_distillation_config.distillation_add_tail
++                else "student_topk_renormalized"
++            )
++            teacher_distribution = teacher_distill_log_probs.detach()
++        else:
++            granularity = "sampled_token_only"
++            teacher_distribution = None
++        metrics["token_details"] = {
++            "weighted_token_loss": per_token_loss,
++            "loss_mask": loss_mask,
++            "teacher_log_distribution": teacher_distribution,
++            "teacher_distribution_granularity": granularity,
++        }
+     return loss, metrics
+ 
+ 

@@ -1,0 +1,70 @@
+{
+  "math_revision": "21a5633873b6a120296cce3e2df9d5550074f4a3",
+  "files": {
+    "math/algebra_train.parquet": {
+      "url": "https://huggingface.co/datasets/EleutherAI/hendrycks_math/resolve/21a5633873b6a120296cce3e2df9d5550074f4a3/algebra/train-00000-of-00001.parquet?download=true",
+      "sha256": "73347f5b55869f21ff094361025dbd12d291e971aa4d72142eacee10438e449f",
+      "rows": 1744
+    },
+    "math/counting_and_probability_train.parquet": {
+      "url": "https://huggingface.co/datasets/EleutherAI/hendrycks_math/resolve/21a5633873b6a120296cce3e2df9d5550074f4a3/counting_and_probability/train-00000-of-00001.parquet?download=true",
+      "sha256": "d37ae017930df41678edee50dcde18c17fb06afaff9eb505c1b95f1002bfcb31",
+      "rows": 771
+    },
+    "math/geometry_train.parquet": {
+      "url": "https://huggingface.co/datasets/EleutherAI/hendrycks_math/resolve/21a5633873b6a120296cce3e2df9d5550074f4a3/geometry/train-00000-of-00001.parquet?download=true",
+      "sha256": "9dbf5e5b55499e696e0ba72da9d85d4f0be3acbf7eaa6cb014b0fc78bb63784f",
+      "rows": 870
+    },
+    "math/intermediate_algebra_train.parquet": {
+      "url": "https://huggingface.co/datasets/EleutherAI/hendrycks_math/resolve/21a5633873b6a120296cce3e2df9d5550074f4a3/intermediate_algebra/train-00000-of-00001.parquet?download=true",
+      "sha256": "0c87f3798ebdfb915b1f9b6fc13c1a8d064c3cb91631ccbe85b83ed5d71150f6",
+      "rows": 1295
+    },
+    "math/number_theory_train.parquet": {
+      "url": "https://huggingface.co/datasets/EleutherAI/hendrycks_math/resolve/21a5633873b6a120296cce3e2df9d5550074f4a3/number_theory/train-00000-of-00001.parquet?download=true",
+      "sha256": "81c08649149b39811f2d1d7ddf5dfccf6c4c8044a2e169cfb24db09160c941f4",
+      "rows": 869
+    },
+    "math/prealgebra_train.parquet": {
+      "url": "https://huggingface.co/datasets/EleutherAI/hendrycks_math/resolve/21a5633873b6a120296cce3e2df9d5550074f4a3/prealgebra/train-00000-of-00001.parquet?download=true",
+      "sha256": "765b526fb5c0b8385cb7be2c16bf4f6f28cf71f2bc15c826abfbb5fa7f8616cc",
+      "rows": 1205
+    },
+    "math/precalculus_train.parquet": {
+      "url": "https://huggingface.co/datasets/EleutherAI/hendrycks_math/resolve/21a5633873b6a120296cce3e2df9d5550074f4a3/precalculus/train-00000-of-00001.parquet?download=true",
+      "sha256": "28bb1ff95525c8d32521509bef91de76339659f5467a381e6e8deea204538f0e",
+      "rows": 746
+    },
+    "math500/test.jsonl": {
+      "url": "https://huggingface.co/datasets/HuggingFaceH4/MATH-500/resolve/6e4ed1a2a79af7d8630a6b768ec859cb5af4d3be/test.jsonl",
+      "sha256": "35dc41080a3680858b27fa7e0533d2d547825316fc5dafe5d316f4ccc5a06132",
+      "rows": 500
+    },
+    "amc23/test.parquet": {
+      "url": "https://huggingface.co/datasets/math-ai/amc23/resolve/80815d37005feb82cd7f8fbc6901d5d3eff43057/test-00000-of-00001.parquet",
+      "sha256": "b696e87ba47be4e879a60fd4ef1d4aa522ba78c5ae013c6aff5cc9788a397c5e",
+      "rows": 40
+    },
+    "olympiadbench/OE_TO_maths_en_COMP.parquet": {
+      "url": "https://huggingface.co/datasets/Hothan/OlympiadBench/resolve/91184b52131e7fc9455fef848035173aea8cc01a/OlympiadBench/OE_TO_maths_en_COMP/OE_TO_maths_en_COMP.parquet",
+      "sha256": "7c17ca2662b3ea77cddcb66a64b04ad9b53d3d32fa372d444a4884739eb1638d"
+    },
+    "olympiadbench/official_source/inference/code/evaluators/evaluator.py": {
+      "url": "https://raw.githubusercontent.com/OpenBMB/OlympiadBench/ba5b26a7e2849940b598a9159c1190daa2b9175f/inference/code/evaluators/evaluator.py",
+      "sha256": "1db73b7a8379a79c9163beb7f13aa02077e90c3f946554daabdc677d6468817f"
+    },
+    "olympiadbench/official_source/inference/code/math_judger.py": {
+      "url": "https://raw.githubusercontent.com/OpenBMB/OlympiadBench/ba5b26a7e2849940b598a9159c1190daa2b9175f/inference/code/math_judger.py",
+      "sha256": "d19fee0db997aeccf0768eca8de7061207ea68cd060bbc678e1ba8d8912d7888"
+    },
+    "olympiadbench/official_source/inference/judge.py": {
+      "url": "https://raw.githubusercontent.com/OpenBMB/OlympiadBench/ba5b26a7e2849940b598a9159c1190daa2b9175f/inference/judge.py",
+      "sha256": "7fd8566d5706ecf565708128d6d66b9c875fcba117d740744df712f5aa082a64"
+    },
+    "olympiadbench/official_source/LICENSE": {
+      "url": "https://raw.githubusercontent.com/OpenBMB/OlympiadBench/ba5b26a7e2849940b598a9159c1190daa2b9175f/LICENSE",
+      "sha256": "3731ca9a793c1a65139ddfbb80db653c12d9ad9f01efead6395afb08a040976c"
+    }
+  }
+}

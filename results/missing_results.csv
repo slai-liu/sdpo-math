@@ -1,0 +1,21 @@
+source_experiment_id,model,seed,checkpoint_step,dataset,field,reason
+sdpo_f2d468e8afff,Qwen2.5-7B-Instruct,42,20,MATH-500,formal_scores,No stored official graded output for first-study classic arm; difficulty arm was selected for formal evaluation.
+sdpo_f2d468e8afff,Qwen2.5-7B-Instruct,42,20,AMC23,formal_scores,No stored official graded output for first-study classic arm; difficulty arm was selected for formal evaluation.
+sdpo_f2d468e8afff,Qwen2.5-7B-Instruct,42,20,OlympiadBench-674,formal_scores,No stored official graded output for first-study classic arm; difficulty arm was selected for formal evaluation.
+sdpo_944235840150,Qwen2.5-7B-Instruct,42,16,MATH-500,formal_scores,Derivation-prefix reference arm has development results only; no retained formal score in the audited archive.
+sdpo_944235840150,Qwen2.5-7B-Instruct,42,16,AMC23,formal_scores,Derivation-prefix reference arm has development results only; no retained formal score in the audited archive.
+sdpo_944235840150,Qwen2.5-7B-Instruct,42,16,OlympiadBench-674,formal_scores,Derivation-prefix reference arm has development results only; no retained formal score in the audited archive.
+sdpo_a607e69e267c,Qwen2.5-7B-Instruct,1729,16,MATH-500,formal_scores,Derivation-prefix reference arm has development results only; no retained formal score in the audited archive.
+sdpo_a607e69e267c,Qwen2.5-7B-Instruct,1729,16,AMC23,formal_scores,Derivation-prefix reference arm has development results only; no retained formal score in the audited archive.
+sdpo_a607e69e267c,Qwen2.5-7B-Instruct,1729,16,OlympiadBench-674,formal_scores,Derivation-prefix reference arm has development results only; no retained formal score in the audited archive.
+sdpo_318e4a177310,Qwen2.5-1.5B-Instruct,42,96,formal_suite,formal_scores,Long-run checkpoints failed the development gate; selected checkpoints are null. Exported degradation measurements are development-only.
+sdpo_89135cae0990,Qwen2.5-1.5B-Instruct,1729,96,formal_suite,formal_scores,Long-run checkpoints failed the development gate; selected checkpoints are null. Exported degradation measurements are development-only.
+sdpo_585008c217c8,Qwen2.5-7B-Instruct,42,96,formal_suite,formal_scores,Long-run checkpoints failed the development gate; selected checkpoints are null. Exported degradation measurements are development-only.
+sdpo_36d3c528ff27,Qwen2.5-7B-Instruct,1729,96,formal_suite,formal_scores,Long-run checkpoints failed the development gate; selected checkpoints are null. Exported degradation measurements are development-only.
+original_7784612c1780,Qwen2.5-7B-Instruct,,0,MATH-500,archived_4k_baseline_grade,Earlier archived 4K baseline lacks stored graded output; do not assign 16K baseline grades to it.
+normalization_A42,Qwen2.5-1.5B-Instruct,42,,,gradient_norm_post_clip,Historical native FSDP recorded pre-clip norm only; no extra gradient collective was run.
+normalization_B42,Qwen2.5-1.5B-Instruct,42,,,gradient_norm_post_clip,Historical native FSDP recorded pre-clip norm only; no extra gradient collective was run.
+normalization_A1729,Qwen2.5-1.5B-Instruct,1729,,,gradient_norm_post_clip,Historical native FSDP recorded pre-clip norm only; no extra gradient collective was run.
+normalization_B1729,Qwen2.5-1.5B-Instruct,1729,,,gradient_norm_post_clip,Historical native FSDP recorded pre-clip norm only; no extra gradient collective was run.
+normalization_all,Qwen2.5-1.5B-Instruct,,,,historical_secondary_helper_fingerprints,Historical contract fingerprints core trainer/helper files only; exact secondary helper historical bytes are not recorded.
+diag_df0d4500d3c6,both,,,selected_training_probes,some_per_generation_grades,Some diagnostic records retain generated text and aggregate correctness only; no new grading was executed for release.
